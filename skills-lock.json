@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "skills": {
+    "grill-me": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/productivity/grill-me/SKILL.md",
+      "computedHash": "784f0dbb7403b0f00324bce9a112f715342777a0daee7bbb7385f9c6f0a170ea"
+    },
+    "n8n-code-javascript": {
+      "source": "czlonkowski/n8n-skills",
+      "ref": "main",
+      "sourceType": "github",
+      "skillPath": "skills/n8n-code-javascript/SKILL.md",
+      "computedHash": "b6359cee7fce64f9e3b81c62df17943d960739d16a2f10539268208c3d056634"
+    },
+    "n8n-code-python": {
+      "source": "czlonkowski/n8n-skills",
+      "ref": "main",
+      "sourceType": "github",
+      "skillPath": "skills/n8n-code-python/SKILL.md",
+      "computedHash": "6fc073fd4bb963dbd961e65dc5a0d6cf1c24106ef2553c83c37774a6094d7ee0"
+    },
+    "n8n-expression-syntax": {
+      "source": "czlonkowski/n8n-skills",
+      "ref": "main",
+      "sourceType": "github",
+      "skillPath": "skills/n8n-expression-syntax/SKILL.md",
+      "computedHash": "6b0b60cb50ca1adcca21939cbf3cf73f47a923ff37ed827d80f6da06f98ffd81"
+    },
+    "n8n-mcp-tools-expert": {
+      "source": "czlonkowski/n8n-skills",
+      "ref": "main",
+      "sourceType": "github",
+      "skillPath": "skills/n8n-mcp-tools-expert/SKILL.md",
+      "computedHash": "f102f271e4fd37f2ccc5070f33f55bc1257d53b5a803568a84aa770cabe58964"
+    },
+    "n8n-node-configuration": {
+      "source": "czlonkowski/n8n-skills",
+      "ref": "main",
+      "sourceType": "github",
+      "skillPath": "skills/n8n-node-configuration/SKILL.md",
+      "computedHash": "69c01df7af940350a56f218a049212bf666c3ee416c070c933996e69635fe023"
+    },
+    "n8n-validation-expert": {
+      "source": "czlonkowski/n8n-skills",
+      "ref": "main",
+      "sourceType": "github",
+      "skillPath": "skills/n8n-validation-expert/SKILL.md",
+      "computedHash": "81452177a63b5654f5412bb70db4bae1f3227da554818b61097bd9e62ebcc37c"
+    },
+    "n8n-workflow-patterns": {
+      "source": "czlonkowski/n8n-skills",
+      "ref": "main",
+      "sourceType": "github",
+      "skillPath": "skills/n8n-workflow-patterns/SKILL.md",
+      "computedHash": "4e75e5344f1cb7d4af328fe48722a221330b454472fee1b7421b806fae9cc199"
+    }
+  }
+}
